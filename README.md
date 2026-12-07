@@ -4,7 +4,7 @@
 
 Это компонент галереи, в которой кадры перелистываются горизонтальным движением курсора или свайпом на сенсорном экране. Несколько статичных изображений накладываются друг на друга, а положение курсора или свайпа выбирает кадр. Компонент не требует библиотек и автономен.
 
-Пример:
+Пример: https://franksergey.github.io/inline-gallery/
 
 >*Код адаптирован из `promo-block.js` и `promo-block.css` проекта [Intuition Design System](https://github.com/intuition-tech/ids). Проект IDS распространяется по лицензии MIT. В адаптированном JavaScript сохранено указание авторства и лицензии.*
 
@@ -68,7 +68,7 @@
 
 This is a gallery component where frames are selected by moving the pointer horizontally or swiping on a touch screen. Multiple static images are stacked on top of each other, and the pointer or swipe position selects the frame. The component requires no libraries and standalone.
 
-Demo:
+Demo: https://franksergey.github.io/inline-gallery/
 
 >*The code is adapted from `promo-block.js` and `promo-block.css` in [Intuition Design System](https://github.com/intuition-tech/ids). IDS is distributed under the MIT License. The adapted JavaScript retains its copyright and license notice.*
 
