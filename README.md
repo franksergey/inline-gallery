@@ -1,8 +1,6 @@
 # Inline Gallery
 
-## Русский
-
-### Что это такое
+## Что это такое RU
 
 Это компонент галереи, в которой кадры перелистываются горизонтальным движением курсора или свайпом на сенсорном экране. Несколько статичных изображений накладываются друг на друга, а положение курсора или свайпа выбирает кадр. Компонент не требует библиотек и автономен.
 
@@ -65,9 +63,8 @@
 - `inline-gallery.js` находит все контейнеры, считает дочерние изображения и по горизонтальному положению указателя выбирает соответствующий кадр. На сенсорном устройстве горизонтальный свайп вызывает те же события указателя.
 - Скрипт обновляет переменные `--index`, `--count` и `--x` у контейнера. Их можно использовать для добавления собственных индикаторов позиции.
 
-## English
 
-### What it is
+## What it is ENG
 
 This is a gallery component where frames are selected by moving the pointer horizontally or swiping on a touch screen. Multiple static images are stacked on top of each other, and the pointer or swipe position selects the frame. The component requires no libraries and standalone.
 
